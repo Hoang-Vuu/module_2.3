@@ -16,7 +16,6 @@ public class Librarymain3 {
 
         library.displayBooks();
 
-        // Display reviews for a book
         System.out.println();
         book1.displayReviews();
         book2.displayReviews();
