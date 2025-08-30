@@ -14,7 +14,6 @@ public class Librarymain3 {
         library.addBook(book1);
         library.addBook(book2);
 
-        // Display all books
         library.displayBooks();
 
         // Display reviews for a book
