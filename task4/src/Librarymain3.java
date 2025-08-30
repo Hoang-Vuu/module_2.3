@@ -6,7 +6,6 @@ public class Librarymain3 {
         book1.setRating(4.5);
         book2.setRating(4.0);
 
-        // Add reviews
         book1.addReview("Very helpful for beginners.");
         book1.addReview("Good explanations with examples.");
         book2.addReview("Excellent reference for advanced topics.");
