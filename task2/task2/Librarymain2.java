@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class Librarymain2 {
     public static void main(String[] args) {
         Book2 book1 = new Book2("Introduction to Java Programming", "John Smith", 2020);
