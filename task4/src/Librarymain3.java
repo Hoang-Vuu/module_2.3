@@ -1,6 +1,5 @@
 public class Librarymain3 {
     public static void main(String[] args) {
-        // Create books
         Book3 book1 = new Book3("Introduction to Java Programming", "John Smith", 2020);
         Book3 book2 = new Book3("Data Structures and Algorithms", "Jane Doe", 2018);
 
