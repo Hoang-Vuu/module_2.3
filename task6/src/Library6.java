@@ -28,5 +28,33 @@ public class Library6 {
         }
     }
 
-public class Library {
+    public Book6 borrowBook(String title, User user) {
+        for (Book6 book : books) {
+            if (book.getTitle().equalsIgnoreCase(title)) {
+                books.remove(book);
+                user.borrowBook(book); // ✅ add to user’s borrowed list
+                System.out.println(user.getName() + " borrowed: \"" + book.getTitle() + "\"");
+                return book;
+            }
+        }
+        System.out.println("Book \"" + title + "\" is not available.");
+        return null;
+    }
+
+    public void returnBook(Book6 book, User user) {
+        if (book != null) {
+            books.add(book);
+            user.returnBook(book); // ✅ remove from user’s borrowed list
+            System.out.println(user.getName() + " returned: \"" + book.getTitle() + "\"");
+        }
+    }
+
+    public boolean isBookAvailable(String title) {
+        for (Book6 book : books) {
+            if (book.getTitle().equalsIgnoreCase(title)) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
