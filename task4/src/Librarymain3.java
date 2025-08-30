@@ -10,7 +10,6 @@ public class Librarymain3 {
         book1.addReview("Good explanations with examples.");
         book2.addReview("Excellent reference for advanced topics.");
 
-        // Create library and add books
         Library3 library = new Library3();
         library.addBook(book1);
         library.addBook(book2);
